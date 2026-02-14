@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathu News</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f4f4;
+        }
+        header {
+            background: #c40000;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background: #333;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: yellow;
+        }
+        .container {
+            padding: 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .main-news {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+        }
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Mathu News</h1>
+    <p>Your Daily Trusted News</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Politics</a>
+    <a href="#">Sports</a>
+    <a href="#">Technology</a>
+    <a href="#">Education</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="main-news">
+        <h2>Breaking News</h2>
+        <p>This is where your top headline news will appear. Update this daily.</p>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Politics</h3>
+            <p>Latest political updates will be shown here.</p>
+        </div>
+        <div class="card">
+            <h3>Sports</h3>
+            <p>Cricket, football and more sports news.</p>
+        </div>
+        <div class="card">
+            <h3>Technology</h3>
+            <p>AI, mobile, and computer news updates.</p>
+        </div>
+        <div class="card">
+            <h3>Education</h3>
+            <p>Exam tips, results, and school news.</p>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Mathu News | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
